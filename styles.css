@@ -19,3 +19,7 @@
 .story-image{position:relative}
 .story-image:after{content:"";position:absolute;left:22px;bottom:-18px;width:72px;height:6px;background:var(--red)}
 @media(max-width:800px){.hero-image{height:330px;min-height:0;margin:0 -20px;border-radius:0 0 22px 22px}}
+/* Social link */
+.footer a:last-child{margin-left:auto}
+.facebook{background:#f5f2ed}.facebook-card{display:flex;align-items:center;justify-content:space-between;gap:40px}.facebook-card h2{margin-bottom:12px}.facebook-card p:not(.eyebrow){color:var(--muted);max-width:560px;margin-bottom:0}
+@media(max-width:800px){.facebook-card{display:block}.facebook-card .button{margin-top:24px}}
